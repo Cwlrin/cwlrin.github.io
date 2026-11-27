@@ -213,7 +213,7 @@ export default defineConfig({
         title: "levy",
         desc: "技术博客与生活碎片",
         author: "levy",
-        avatar: "https://www.levy.asia/_nuxt/avatar.BZlFA9uF.jpg",
+        avatar: "https://levy.asia/_nuxt/avatar.DXs9uOgo.webp",
       },
     ],
   },
