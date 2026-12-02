@@ -1,3 +1,9 @@
+# 包目录清单：pnpm 11 会校验 workspace 清单里的 packages 字段，
+# 缺失时 `pnpm run <script>` 直接报 "packages field missing or empty"
+# （哪怕仓库里只有根包）。本仓库是单包仓库，把根目录作为唯一成员。
+packages:
+  - "."
+
 # pnpm 配置：允许这些依赖执行 postinstall 构建脚本（下载/编译二进制）
 # 对应原 bun 的 trustedDependencies 语义；pnpm 11 使用 allowBuilds 格式
 allowBuilds:
